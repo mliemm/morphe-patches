@@ -50,6 +50,7 @@ import app.morphe.patches.shared.misc.settings.preference.noTitleUnsortedPrefere
 import app.morphe.patches.shared.misc.settings.settingsPatch
 import app.morphe.patches.youtube.misc.commandrouter.commandRouterHookPatch
 import app.morphe.patches.youtube.misc.extension.sharedExtensionPatch
+import app.morphe.patches.youtube.misc.siteupdate.siteUpdatePatch
 import app.morphe.patches.youtube.misc.fix.accessibility.fixCaptionsAccessibilityPatch
 import app.morphe.patches.youtube.misc.fix.accessibility.fixShortsAccessibilityPatch
 import app.morphe.patches.youtube.misc.fix.accessibility.fixTouchExplorationPatch
@@ -213,6 +214,7 @@ val settingsPatch = patch(
         commandRouterHookPatch,
         addResourcesPatch,
         versionCheckPatch,
+        siteUpdatePatch,
         // Currently there is no easy way to make patches mandatory,
         // so for now these are all dependents of this patch.
         fixCaptionsAccessibilityPatch,
@@ -274,6 +276,15 @@ val settingsPatch = patch(
             SwitchPreference("morphe_show_menu_icons"),
             SwitchPreference("morphe_native_snackbar", summary = true),
             customSettingsNamePreference()
+        )
+
+        PreferenceScreen.MISC.addPreferences(
+            SwitchPreference("morphe_site_update_check", summary = true),
+            NonInteractivePreference(
+                key = "morphe_site_update_check_now",
+                tag = "app.morphe.extension.youtube.settings.preference.CheckForUpdatePreference",
+                selectable = true
+            )
         )
 
         PreferenceScreen.MISC.addPreferences(

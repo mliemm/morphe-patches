@@ -778,6 +778,11 @@ After a video with the Ask button is opened once, the feature works with all vid
     <string name="morphe_comment_search_cleared">Search cleared. Change the sort order or open the comments again to show all comments</string>
 
     <!-- layout.hide.signintotv.disableSignInToTVPopupPatch -->
+    <string name="morphe_site_update_check_title">Check for new builds of this app</string>
+    <string name="morphe_site_update_check_summary_on">Once a day when YouTube opens, asks patch.mliem.com if a newer build is out and offers to install it.</string>
+    <string name="morphe_site_update_check_summary_off">Does not ask patch.mliem.com for new builds when YouTube opens.</string>
+    <string name="morphe_site_update_check_now_title">Check for an update now</string>
+    <string name="morphe_site_update_check_now_summary">Asks patch.mliem.com for a newer build and offers to install it. Works even with the daily check off.</string>
     <string name="morphe_disable_sign_in_to_tv_popup_title">Disable \'Sign in to TV\' popup</string>
     <string name="morphe_disable_connect_your_devices_popup_title">Disable \'Connect your devices\' popup</string>
 
