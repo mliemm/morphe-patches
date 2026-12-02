@@ -265,6 +265,15 @@ val settingsPatch = patch(
             selectable = true
         )
 
+        // A reset row at the bottom of the root screen, after every section.
+        preferences += NonInteractivePreference(
+            key = "morphe_settings_screen_99_reset",
+            titleKey = "morphe_reset_settings_title",
+            summaryKey = "morphe_reset_settings_summary",
+            tag = "app.morphe.extension.youtube.settings.preference.ResetSettingsPreference",
+            selectable = true
+        )
+
         if (!is_21_30_or_greater) {
             PreferenceScreen.GENERAL.addPreferences(
                 SwitchPreference("morphe_restore_old_settings_menus")
