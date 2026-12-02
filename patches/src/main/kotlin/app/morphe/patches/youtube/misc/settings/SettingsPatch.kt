@@ -279,7 +279,8 @@ val settingsPatch = patch(
         )
 
         PreferenceScreen.MISC.addPreferences(
-            SwitchPreference("morphe_site_update_check", summary = true),
+            // The on and off summaries are picked up from the strings at runtime.
+            SwitchPreference("morphe_site_update_check"),
             NonInteractivePreference(
                 key = "morphe_site_update_check_now",
                 tag = "app.morphe.extension.youtube.settings.preference.CheckForUpdatePreference",
