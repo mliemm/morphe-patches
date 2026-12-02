@@ -16,94 +16,95 @@ Second \"item\" text"</string>
 
 -->
 <resources>
-  <!-- misc.androidauto.androidAutoPatch -->
-  <!-- app.morphe.patches.music.interaction.jam -->
-  <!-- layout.branding.customBrandingPatch -->
-  <!-- layout.branding.header.changeHeaderPatch -->
-  <!-- misc.album.albumMusicVideoPatch -->
-  <!-- misc.audiovideoswitch.enableAudioVideoSwitchPatch -->
-  <!-- interaction.downloads.downloadsPatch -->
-  <!-- 'Download' should be translated using the same localized wording YouTube displays for the menu. -->
-  <!-- misc.medianotification.mediaNotificationControlsPatchMusic -->
-  <!-- misc.settings.settingsPatch -->
-  <!-- ad.hideAdsPatch -->
-  <!-- layout.hide.general.hideLayoutComponentsPatch -->
-  <!-- interaction.crossfade.crossfadePatch -->
-  <!--- "TV Simply" and "visionOS" must be kept untranslated -->
-  <!-- Empty string because custom preference handles the title itself -->
-  <!--- "TV Simply" and "visionOS" must be kept untranslated -->
-  <!-- interaction.remember.repeatstate.rememberRepeatStatePatch-->
-  <!-- interaction.remember.shufflestate.rememberShuffleStatePatch -->
-  <!-- interaction.pausewhenmuted.pauseWhenMutedPatch -->
-  <!-- interaction.sonos.sonosCastPatch -->
-  <!-- video.speed.playbackSpeedPatch -->
-  <!-- video.effects.videoEffectsPatch -->
-  <!-- layout.captions.disableAutoCaptionsPatch -->
-  <!-- interaction.audioducking.disableAudioDuckingPatch -->
-  <!-- interaction.likefilter.queueLikeFilterPatch -->
-  <!-- interaction.dislikeredirection.disableDislikeRedirectionPatch -->
-  <!-- interaction.trackswipe.disableSwipeToChangeTrackPatch -->
-  <!-- interaction.loop.loopVideoPatch -->
-  <!-- interaction.playlisttracktap.playlistTrackTapPatch -->
-  <!-- 'Added to queue' should be translated using the same localized wording YouTube Music displays for the toast. -->
-  <!-- layout.playlisttags.playlistTagsPatch -->
-  <!-- %s is the name of the tag. -->
-  <!-- %s is the number of hidden tags. -->
-  <!-- %s is the name of the playlist. -->
-  <!-- %s is the number of playlists that have the tag. -->
-  <!-- %s is the name of the tag. -->
-  <!-- layout.hide.actionbuttons.hideActionButtonsPatch -->
-  <!-- 'Live chat replay' should be translated using the same localized wording YouTube Music displays for the button. -->
-  <!-- 'Lyrics' should be translated using the same localized wording YouTube Music displays for the button. -->
-  <!-- 'Share' should be translated using the same localized wording YouTube Music displays for the button. -->
-  <!-- 'Save' should be translated using the same localized wording YouTube Music displays for the button. -->
-  <!-- 'Download' should be translated using the same localized wording YouTube Music displays for the button. -->
-  <!-- 'Start radio' should be translated using the same localized wording YouTube Music displays for the button. -->
   <!-- flyoutmenu.components.hideFlyoutMenuComponentsPatch -->
-  <!-- layout.startpage.changeStartPagePatch -->
-  <!-- layout.orientation.forcePortraitOrientationPatch -->
-  <!-- layout.miniplayer.changeMiniplayerColorPatch -->
-  <!-- layout.miniplayer.miniplayerNextPreviousButtonsPatch -->
-  <!-- layout.miniplayer.enableForcedMiniplayerPatch -->
-  <!-- layout.miniplayer.enableSwipeToDismissMiniplayerPatch -->
-  <!-- layout.buttons.navigation.navigationBarPatch -->
-  <!-- 'Home' should be translated using the same localized wording YouTube Music displays for the tab. -->
-  <!-- 'Samples' should be translated using the same localized wording YouTube Music displays for the tab. -->
-  <!-- 'Explore' should be translated using the same localized wording YouTube Music displays for the tab. -->
-  <!-- 'Library' should be translated using the same localized wording YouTube Music displays for the tab. -->
-  <!-- 'Upgrade' should be translated using the same localized wording YouTube Music displays for the tab. -->
-  <!-- Labels of the preview, shown before the navigation bar was seen. Use the same localized wording YouTube Music displays for the tabs. -->
-  <!-- 'Activity' should be translated using the same localized wording YouTube Music displays for the tab. -->
-  <!-- 'Ask Music' should be translated using the same localized wording YouTube Music displays for the tab. -->
-  <!-- interaction.scrobbling.scrobblingPatch -->
-  <!-- 'scrobbling' must be kept untranslated -->
-  <!-- 'scrobbled' must be kept untranslated -->
-  <!-- 'scrobble' must be kept untranslated -->
-  <!-- 'scrobble' must be kept untranslated -->
-  <!-- 'scrobble' must be kept untranslated -->
-  <!-- 'scrobble' must be kept untranslated -->
-  <!-- 'scrobbling' must be kept untranslated -->
-  <!-- 'scrobbling' must be kept untranslated -->
+  <!-- interaction.audioducking.disableAudioDuckingPatch -->
+  <!-- interaction.crossfade.crossfadePatch -->
+  <!-- Empty string because custom preference handles the title itself -->
+  <!--- "TV Simply" must be kept untranslated -->
+  <!--- "TV Simply" must be kept untranslated -->
+  <!--- "TV Simply" and "visionOS" must be kept untranslated -->
   <!-- interaction.discordrpc.discordRpcPatch -->
   <!-- 'Discord Rich Presence' must be kept untranslated -->
-  <!-- %s is the Discord user name. -->
   <!-- %s is the error, such as 'HTTP 400'. -->
+  <!-- %s is the Discord user name. -->
   <!-- Placeholders such as {song.name} must be kept untranslated. -->
+  <!-- interaction.dislikeredirection.disableDislikeRedirectionPatch -->
+  <!-- interaction.downloads.downloadsPatch -->
+  <!-- 'Download' should be translated using the same localized wording YouTube displays for the menu. -->
+  <!-- interaction.jam.jamQueueSharingPatch -->
+  <!-- interaction.likefilter.queueLikeFilterPatch -->
+  <!-- interaction.loop.loopVideoPatch -->
+  <!-- interaction.pausewhenmuted.pauseWhenMutedPatch -->
+  <!-- interaction.playlisttracktap.playlistTrackTapPatch -->
+  <!-- 'Added to queue' should be translated using the same localized wording YouTube Music displays for the toast. -->
+  <!-- interaction.remember.repeatstate.rememberRepeatStatePatch -->
+  <!-- interaction.remember.shufflestate.rememberShuffleStatePatch -->
+  <!-- interaction.scrobbling.scrobblingPatch -->
+  <!-- 'scrobbling' must be kept untranslated -->
+  <!-- 'scrobbling' must be kept untranslated -->
+  <!-- 'scrobble' must be kept untranslated -->
+  <!-- 'scrobble' must be kept untranslated -->
+  <!-- 'scrobble' must be kept untranslated -->
+  <!-- 'scrobble' must be kept untranslated -->
+  <!-- 'scrobbling' must be kept untranslated -->
+  <!-- 'scrobbled' must be kept untranslated -->
+  <!-- interaction.sonos.sonosCastPatch -->
   <!-- interaction.soundproof.soundProofPatch -->
   <!-- 'SoundProof' must be kept untranslated -->
-  <!-- %1$s is the artist name, %2$s the share of AI votes. Example: Skipped 10mm (AI, 100%) -->
+  <!-- 'SoundProof' and 'SoundProof-Dumps' must be kept untranslated -->
+  <!-- Number of votes saying the artist is AI. Example: 41 AI -->
+  <!-- Number of votes saying the artist is human. Example: 3 human -->
   <!-- Share of the votes on the majority side. Example: 93% AI -->
   <!-- Share of the votes on the majority side. Example: 92% human -->
-  <!-- Total number of votes, always more than one. Example: 44 votes -->
-  <!-- Number of votes saying the artist is human. Example: 3 human -->
-  <!-- Number of votes saying the artist is AI. Example: 41 AI -->
   <!-- 'SoundProof' must be kept untranslated -->
-  <!-- 'SoundProof' and 'SoundProof-Dumps' must be kept untranslated -->
+  <!-- Total number of votes, always more than one. Example: 44 votes -->
+  <!-- %1$s is the artist name, %2$s the share of AI votes. Example: Skipped 10mm (AI, 100%) -->
+  <!-- interaction.trackswipe.disableSwipeToChangeTrackPatch -->
   <!-- layout.applemusicartwork.appleMusicArtworkPatch -->
+  <!-- layout.branding.customBrandingPatch -->
+  <!-- layout.branding.header.changeHeaderPatch -->
+  <!-- layout.buttons.navigation.navigationBarPatch -->
+  <!-- 'Activity' should be translated using the same localized wording YouTube Music displays for the tab. -->
+  <!-- 'Ask Music' should be translated using the same localized wording YouTube Music displays for the tab. -->
+  <!-- 'Explore' should be translated using the same localized wording YouTube Music displays for the tab. -->
+  <!-- 'Home' should be translated using the same localized wording YouTube Music displays for the tab. -->
+  <!-- 'Library' should be translated using the same localized wording YouTube Music displays for the tab. -->
+  <!-- 'Samples' should be translated using the same localized wording YouTube Music displays for the tab. -->
+  <!-- 'Upgrade' should be translated using the same localized wording YouTube Music displays for the tab. -->
+  <!-- Labels of the preview, shown before the navigation bar was seen. Use the same localized wording YouTube Music displays for the tabs. -->
+  <!-- layout.captions.disableAutoCaptionsPatch -->
+  <!-- layout.hide.actionbuttons.hideActionButtonsPatch -->
+  <!-- 'Download' should be translated using the same localized wording YouTube Music displays for the button. -->
+  <!-- 'Live chat replay' should be translated using the same localized wording YouTube Music displays for the button. -->
+  <!-- 'Lyrics' should be translated using the same localized wording YouTube Music displays for the button. -->
+  <!-- 'Start radio' should be translated using the same localized wording YouTube Music displays for the button. -->
+  <!-- 'Save' should be translated using the same localized wording YouTube Music displays for the button. -->
+  <!-- 'Share' should be translated using the same localized wording YouTube Music displays for the button. -->
+  <!-- layout.hide.general.hideLayoutComponentsPatch -->
   <!-- layout.lyrics.lyricsPatch -->
   <!-- Shown under the lyrics. The placeholder is a service name such as LRCLIB. -->
   <!-- Tappable label under the lyrics that turns the translation on. -->
+  <!-- layout.miniplayer.changeMiniplayerColorPatch -->
+  <!-- layout.miniplayer.enableForcedMiniplayerPatch -->
+  <!-- layout.miniplayer.enableSwipeToDismissMiniplayerPatch -->
+  <!-- layout.miniplayer.miniplayerNextPreviousButtonsPatch -->
+  <!-- layout.orientation.forcePortraitOrientationPatch -->
+  <!-- layout.playlisttags.playlistTagsPatch -->
+  <!-- %s is the name of the playlist. -->
+  <!-- %s is the number of hidden tags. -->
+  <!-- %s is the name of the tag. -->
+  <!-- %s is the number of playlists that have the tag. -->
+  <!-- %s is the name of the tag. -->
+  <!-- layout.startpage.changeStartPagePatch -->
+  <!-- misc.album.albumMusicVideoPatch -->
+  <!-- misc.androidauto.androidAutoPatch -->
+  <!-- misc.audiovideoswitch.enableAudioVideoSwitchPatch -->
+  <!-- misc.medianotification.mediaNotificationControlsPatchMusic -->
+  <!-- misc.settings.settingsPatch -->
+  <!-- ad.hideAdsPatch -->
   <!-- misc.spoof.appversion.spoofAppVersionPatch -->
+  <!-- video.effects.videoEffectsPatch -->
+  <!-- video.speed.playbackSpeedPatch -->
   <!-- Shared YouTube Music strings -->
   <!-- Title of the row added to playlist menus, the filter button, and the Tags header. -->
 </resources>
